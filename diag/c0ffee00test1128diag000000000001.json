@@ -1,0 +1,36 @@
+{
+  "token": "c0ffee00test1128diag000000000001",
+  "createdAt": "2026-12-05T14:37:46.644Z",
+  "overall": "green",
+  "headline": "Test pack: idle rpm steady, no fault codes; most checks lack data",
+  "items": [
+    {
+      "name": "Fault codes",
+      "status": "green",
+      "finding": "No stored or pending codes. Check engine light is off.",
+      "advice": "Nothing to do."
+    },
+    {
+      "name": "Idle stability",
+      "status": "green",
+      "finding": "Rpm stayed 800 to 900, average 850, over a 30 s drive. Speed data was not in the pack, so standstill could not be confirmed.",
+      "advice": "Normal idle band. Recheck on a real drive with speed data."
+    },
+    {
+      "name": "Not checked",
+      "status": "green",
+      "finding": "No data for coolant, oil temp, intake air, ambient, voltage, battery, fuel level, fuel trims, load, MAF/MAP or throttle. Clutch slip and driving notes need speed data.",
+      "advice": "Run a full Smart Diagnosis on a real drive of 10+ minutes."
+    }
+  ],
+  "notChecked": [
+    "Cooling",
+    "Charging",
+    "Battery",
+    "Intake heat",
+    "Clutch slip",
+    "Fuel trims",
+    "Load/airflow",
+    "Driving notes"
+  ]
+}
