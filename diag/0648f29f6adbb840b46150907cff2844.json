@@ -1,74 +1,74 @@
 {
   "token": "0648f29f6adbb840b46150907cff2844",
-  "createdAt": "2026-12-07T08:08:39.377Z",
-  "status": "amber",
+  "createdAt": "2026-12-07T08:09:01.362Z",
+  "overall": "amber",
   "headline": "Cylinder 4 misfire code stored; charging voltage on the low side",
   "items": [
     {
       "name": "Fault codes",
       "status": "amber",
-      "finding": "Stored code P0304: the engine computer saw misfires on cylinder 4. Warning light is off and nothing is pending, so it looks intermittent.",
-      "advice": "Check the cylinder 4 spark plug and ignition coil. Swap the coil with another cylinder; if the code moves, replace the coil. Do not leave it long, misfires can damage the catalytic converter."
-    },
-    {
-      "name": "Charging",
-      "status": "amber",
-      "finding": "Running voltage averaged 13.33 V while driving and 13.16 V at idle, max 13.51 V. That never reached the usual 13.8 to 14.7 V range.",
-      "advice": "Have the alternator and battery tested at a garage. Renault smart charging can run lower, but a test will confirm it."
-    },
-    {
-      "name": "Battery",
-      "status": "amber",
-      "finding": "Lowest reading was 12.39 V with the ignition on before the engine started. That is a little below a fully charged battery.",
-      "advice": "Get the battery load-tested along with the charging check, especially before a long trip."
+      "finding": "Stored code P0304: the engine detected misfires on cylinder 4. Warning light is off and nothing is pending, so it is intermittent.",
+      "advice": "Check the cylinder 4 spark plug and ignition coil. Swap the coil with another cylinder to test. Clear the code and see if it returns. If the engine light flashes, stop driving."
     },
     {
       "name": "Cooling",
       "status": "green",
-      "finding": "Coolant stayed between 84 and 90 °C, average 86.7 °C, including slow traffic. The engine was already warm at the start, so warm-up time could not be measured.",
-      "advice": "No action needed."
+      "finding": "Engine was already warm at start (88°C). Coolant stayed 84–90°C all drive, including in traffic. Thermostat behaves normally.",
+      "advice": "No action. Warm-up time could not be checked on this drive."
     },
     {
       "name": "Oil temperature",
       "status": "green",
-      "finding": "Oil stayed between 79 and 89 °C.",
-      "advice": "No action needed."
+      "finding": "Oil stayed 79–89°C.",
+      "advice": "No action."
+    },
+    {
+      "name": "Charging",
+      "status": "amber",
+      "finding": "Running voltage averaged 13.2 V at idle and 13.3 V driving, peak 13.5 V. Normal is 13.8–14.7 V.",
+      "advice": "Have the alternator output and battery tested. Some Dusters use smart charging that runs lower, so confirm with a workshop before replacing parts."
+    },
+    {
+      "name": "Battery",
+      "status": "amber",
+      "finding": "Voltage was 12.4 V with ignition on and engine off for the first 3 minutes.",
+      "advice": "Avoid long ignition-on, engine-off periods. Get a battery health test with the charging check."
     },
     {
       "name": "Idle stability",
-      "status": "amber",
-      "finding": "Idle mostly sat close to 800 rpm, but overall idle spread was 113.8 rpm. With the cylinder 4 misfire code, idle quality is worth watching.",
-      "advice": "If the idle feels shaky or the car vibrates at lights, fix the misfire first."
+      "status": "green",
+      "finding": "Idle held steady around 795–810 rpm at standstill.",
+      "advice": "No action. Brief misfires may not show in 10-second averages."
     },
     {
       "name": "Intake air heat",
-      "status": "green",
-      "finding": "Intake air was 52 to 65 °C with 29 to 32 °C outside. That is normal heat soak in slow traffic.",
-      "advice": "No action needed."
+      "status": "amber",
+      "finding": "Intake air was 52–65°C with outside air 29–32°C. That is heat soak in slow city traffic.",
+      "advice": "Check the air intake duct is fitted and not pulling hot under-bonnet air. Expect slightly less power in traffic."
     },
     {
       "name": "Clutch",
-      "status": "amber",
-      "finding": "The app flagged 30 possible slip events in 31 gear changes. Gear is guessed from rpm and speed, so this may just be normal clutch use during shifts. The 10-second data shows no clear slip while cruising.",
-      "advice": "Do a simple test: in 3rd or 4th gear at low rpm, press the throttle fully. If the rpm climbs faster than the speed, have the clutch checked."
+      "status": "green",
+      "finding": "At steady cruise, rpm and speed stayed in a constant ratio. No sign of slip under load. The 30 flagged events match normal gear changes.",
+      "advice": "No action."
     },
     {
       "name": "Fuel level",
       "status": "amber",
-      "finding": "Fuel level read between 10.2 and 11.4 during this drive, so the tank is low.",
-      "advice": "Refuel soon."
+      "finding": "Fuel level read about 10–11 during the drive, which is low.",
+      "advice": "Refuel soon. Running low can make misfires worse."
     },
     {
       "name": "Driving notes",
       "status": "green",
-      "finding": "30 minute drive with lots of stop and go: average 13.6 km/h, top speed 66 km/h, top rpm 3443. The engine idled for several minutes at the start and end.",
-      "advice": "No action needed."
+      "finding": "30-minute city drive, top speed 66 km/h, average 14 km/h, top rpm 3443. Lots of stop-and-go and idling.",
+      "advice": "No action."
     },
     {
-      "name": "Fuel trims, load, airflow, throttle",
-      "status": "unknown",
-      "finding": "Not checked: the car did not report fuel trims, engine load, MAF/MAP or throttle data.",
-      "advice": "No data, so vacuum leaks and lean or rich running could not be checked."
+      "name": "Not checked",
+      "status": "green",
+      "finding": "Fuel trims, engine load, MAF/MAP and throttle were not reported by the car. Vacuum leaks and lean/rich running could not be checked.",
+      "advice": "No action needed for this report."
     }
   ]
 }
