@@ -1,68 +1,80 @@
 {
   "token": "0648f29f6adbb840b46150907cff2844",
-  "createdAt": "2026-12-07T08:07:53.214Z",
+  "createdAt": "2026-12-07T08:07:56.790Z",
   "overall": "amber",
-  "headline": "Cylinder 4 misfire code stored; charging voltage a bit low",
+  "headline": "Cylinder 4 misfire code stored and charging voltage on the low side",
   "items": [
     {
       "name": "Fault codes",
       "status": "amber",
-      "finding": "Stored code P0304: cylinder 4 misfire was detected at some point. The check-engine light is off and there is no pending code.",
-      "advice": "Check the cylinder 4 spark plug and ignition coil first (swap the coil with another cylinder to test), then the injector. Clear the code and see if it comes back."
-    },
-    {
-      "name": "Idle stability",
-      "status": "amber",
-      "finding": "Idle sits steady near 800 rpm when stopped. The overall idle spread was 114 rpm, mostly from the start-up and pull-away moments.",
-      "advice": "Idle looks fine now. Because of the misfire code, watch for shaking or rough idle at stops."
+      "finding": "Stored code P0304: the engine logged misfires on cylinder 4. Warning light is off and nothing is pending.",
+      "advice": "Check the cylinder 4 spark plug and ignition coil first (swap the coil with another cylinder to test), then the injector. Clear the code and see if it returns."
     },
     {
       "name": "Charging",
       "status": "amber",
-      "finding": "Running voltage averaged 13.2 V at idle and 13.3 V driving, max 13.5 V. That is below the usual 13.8 to 14.7 V.",
-      "advice": "This may be the car's smart charging keeping voltage low. Have the battery and alternator tested if you see slow starts or dim lights."
+      "finding": "Running voltage stayed between about 13.2 and 13.5 V (idle 13.16 V, driving 13.33 V). It never reached the normal 13.8 to 14.7 V range.",
+      "advice": "Have the alternator output and battery tested. Some Renaults charge lower on purpose to save fuel, so confirm with a proper test before replacing parts."
     },
     {
       "name": "Battery",
-      "status": "green",
-      "finding": "Lowest reading was 12.4 V with the engine off and ignition on.",
-      "advice": "Battery rest voltage looks acceptable."
+      "status": "amber",
+      "finding": "Lowest reading was 12.39 V while the engine was off at the start. That suggests the battery is only partly charged.",
+      "advice": "Do a resting battery test after the car sits overnight. Below 12.4 V regularly means charge or replace it."
     },
     {
       "name": "Cooling",
       "status": "green",
-      "finding": "Engine was already warm. Coolant stayed between 84 and 90 °C in slow traffic with 29 to 32 °C outside.",
-      "advice": "Thermostat and fan look fine. No overheating."
+      "finding": "Coolant stayed between 84 and 90 °C in 29 to 32 °C heat and slow traffic. No overheating.",
+      "advice": "Nothing to do."
+    },
+    {
+      "name": "Warm-up / thermostat",
+      "status": "green",
+      "finding": "The engine was already warm at the start (88 °C), so warm-up time could not be measured.",
+      "advice": "A cold-start drive will let this be checked."
     },
     {
       "name": "Oil temperature",
       "status": "green",
-      "finding": "Oil stayed between 79 and 89 °C.",
-      "advice": "Normal."
+      "finding": "Oil ran between 79 and 89 °C, a normal range.",
+      "advice": "Nothing to do."
+    },
+    {
+      "name": "Idle stability",
+      "status": "green",
+      "finding": "At standstill the engine held a steady 795 to 810 rpm. No rough idle seen in this data.",
+      "advice": "Watch for shaking at idle, since the stored misfire code can show up there."
     },
     {
       "name": "Intake air heat",
-      "status": "amber",
-      "finding": "Intake air averaged 58 °C, peaking at 65 °C, about 28 °C above outside air. Average speed was only 14 km/h.",
-      "advice": "Usual heat soak in slow traffic. Check the air filter and intake duct are clean and fitted."
+      "status": "green",
+      "finding": "Intake air was 52 to 65 °C against 29 to 32 °C outside. That is usual heat soak in slow traffic.",
+      "advice": "Nothing to do."
     },
     {
       "name": "Clutch",
       "status": "green",
-      "finding": "At steady cruise, engine speed and road speed stayed in a fixed ratio, so no slip showed. The app flagged 30 events over 31 gear changes, which looks like normal shifting.",
-      "advice": "No action. Recheck if rpm rises without speed when accelerating hard."
+      "finding": "At steady cruising (about 50 to 58 km/h) the rpm-to-speed ratio stayed constant, so no slip at cruise. The 30 flagged events match the 31 gear changes and look like normal clutch engagement.",
+      "advice": "No action. If the revs flare under hard acceleration in high gear, have the clutch checked."
+    },
+    {
+      "name": "Fuel level",
+      "status": "amber",
+      "finding": "Fuel level read about 10 to 11 throughout, which is low if it is a percentage.",
+      "advice": "Refuel soon."
     },
     {
       "name": "Driving notes",
       "status": "green",
-      "finding": "30-minute drive, max 66 km/h, average 14 km/h, with about 2.5 minutes of idle before moving and 3 minutes at the end. Fuel level read about 10 to 11.",
-      "advice": "If that fuel figure is percent, the tank is low. Refuel soon."
+      "finding": "30-minute drive, mostly slow city traffic: average 13.6 km/h, top 66 km/h, long stops and idling.",
+      "advice": "Nothing to do."
     },
     {
-      "name": "Fuel trims, load, airflow, throttle",
-      "status": "amber",
-      "finding": "Not checked. The car did not report these extra readings.",
-      "advice": "Not enough data to check for lean or rich running or vacuum leaks."
+      "name": "Not checked",
+      "status": "green",
+      "finding": "The car did not report fuel trims, engine load, MAF/MAP or throttle data, so lean/rich mixture, vacuum leaks and airflow could not be checked.",
+      "advice": "No action needed."
     }
   ]
 }
