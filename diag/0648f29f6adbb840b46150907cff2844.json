@@ -1,74 +1,74 @@
 {
   "token": "0648f29f6adbb840b46150907cff2844",
-  "createdAt": "2026-12-07T08:08:14.100Z",
+  "createdAt": "2026-12-07T08:08:33.628Z",
   "overall": "amber",
-  "headline": "Cylinder 4 misfire code stored and charging voltage low; temps fine",
+  "headline": "Cylinder 4 misfire code stored; charging voltage a bit low",
   "items": [
     {
       "name": "Fault codes",
       "status": "amber",
-      "finding": "Stored code P0304: misfire detected in cylinder 4. No pending codes. Warning light is off.",
-      "advice": "Check the cylinder 4 spark plug, ignition coil and injector. Swap the coil with another cylinder to see if the fault moves. Clear the code and watch if it returns."
+      "finding": "Stored code P0304: the engine computer saw misfires on cylinder 4. No pending codes. Warning light is off.",
+      "advice": "Check the cylinder 4 spark plug and ignition coil soon. Swap the coil with another cylinder; if the code moves, replace the coil. Do not ignore it, misfires can damage the catalytic converter."
     },
     {
       "name": "Charging",
       "status": "amber",
-      "finding": "Running voltage averaged 13.2 V (13.16 V at idle, 13.33 V driving, max 13.51 V). Normal is 13.8 to 14.7 V.",
-      "advice": "Have the alternator and regulator tested. The Duster may use smart charging, which can run lower, but a test will confirm."
+      "finding": "Running voltage was 13.16 V at idle and 13.33 V driving, peak 13.51 V. Normal is 13.8 to 14.7 V.",
+      "advice": "Have the battery and alternator tested. The Duster's smart charging can run lower, but if lights dim or starting gets slow, check the alternator."
     },
     {
       "name": "Battery",
       "status": "amber",
-      "finding": "Lowest voltage was 12.39 V, seen while the engine was off at the start. This suggests a battery that is not fully charged.",
-      "advice": "Have the battery load-tested, especially if starts feel slow."
+      "finding": "Lowest reading was 12.39 V, with the ignition on and engine off for about 3.5 minutes before starting. That points to a battery not fully charged.",
+      "advice": "Avoid long ignition-on time with the engine off. Get a battery load test, especially if it is over 3 years old."
     },
     {
       "name": "Cooling",
       "status": "green",
-      "finding": "Coolant stayed between 84 and 90 °C, including in slow traffic with 29 to 32 °C outside. The engine was already warm at the start.",
-      "advice": "No action. Warm-up time and thermostat opening could not be judged because the engine started warm."
-    },
-    {
-      "name": "Idle stability",
-      "status": "amber",
-      "finding": "Warm idle averaged a steady 800 rpm, but the overall idle spread was 114 rpm, which is a bit high.",
-      "advice": "Watch for a shaky idle. It may be linked to the cylinder 4 misfire."
+      "finding": "Engine was already warm at start. Coolant stayed 84 to 90 °C in slow traffic at 29 to 32 °C outside.",
+      "advice": "No action. Thermostat and fan look fine. Warm-up time could not be measured on this drive."
     },
     {
       "name": "Oil temperature",
       "status": "green",
-      "finding": "Oil stayed between 79 and 89 °C.",
+      "finding": "Oil stayed 79 to 89 °C.",
       "advice": "No action."
+    },
+    {
+      "name": "Idle stability",
+      "status": "green",
+      "finding": "Idle held close to 800 rpm when stopped. Overall idle variation was 113.8 rpm, mostly from transitions.",
+      "advice": "No action now. Watch for rough idle, which would fit the cylinder 4 misfire."
     },
     {
       "name": "Intake air heat",
       "status": "green",
-      "finding": "Intake air was 52 to 65 °C with 29 to 32 °C outside. That is normal heat soak at low traffic speeds.",
-      "advice": "No action."
+      "finding": "Intake air was 52 to 65 °C, about 28 °C above outside air, in slow stop-go traffic.",
+      "advice": "Normal for heavy traffic. No action."
     },
     {
       "name": "Clutch",
-      "status": "green",
-      "finding": "Engine speed and road speed stayed in a steady ratio in cruising stretches, so no slip was seen while driving. The 30 flagged events match the 31 gear changes and pull-aways, which is normal clutch engagement.",
-      "advice": "No action. Recheck if rpm rises without the car speeding up."
+      "status": "amber",
+      "finding": "30 slip events flagged over 31 shifts. Gear is inferred, not read from the car, so this likely counts normal clutch engagement.",
+      "advice": "Simple check: in 4th gear around 50 km/h, press the accelerator firmly. If rpm climbs but speed does not, the clutch is slipping."
     },
     {
       "name": "Fuel level",
       "status": "amber",
-      "finding": "Fuel level read about 10 to 11 (likely percent) for the whole drive.",
-      "advice": "Fill up soon."
+      "finding": "Fuel was about 10 to 11 percent.",
+      "advice": "Refuel soon. Running low can pull debris into the fuel pump."
     },
     {
       "name": "Driving notes",
       "status": "green",
-      "finding": "30 minute drive, mostly slow traffic: average 13.6 km/h, top 66 km/h, top 3443 rpm. The engine was off for the first 3.5 minutes.",
-      "advice": "No action."
+      "finding": "30 minute drive, mostly slow traffic. Average 13.6 km/h, top 66 km/h, max 3443 rpm.",
+      "advice": "No concerns from the driving pattern."
     },
     {
       "name": "Not checked",
-      "status": "amber",
-      "finding": "The car reported no extra PIDs, so fuel trims, engine load, airflow (MAF/MAP) and throttle could not be checked. Lean/rich and vacuum leaks could not be checked either.",
-      "advice": "No action needed. These checks will run if the car reports those values."
+      "status": "green",
+      "finding": "Fuel trims, engine load, airflow (MAF/MAP) and throttle were not reported by the car, so vacuum leaks and mixture could not be checked.",
+      "advice": "No action needed for this report."
     }
   ]
 }
