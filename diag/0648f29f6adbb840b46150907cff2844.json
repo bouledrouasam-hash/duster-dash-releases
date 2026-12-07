@@ -1,74 +1,74 @@
 {
   "token": "0648f29f6adbb840b46150907cff2844",
-  "createdAt": "2026-12-07T08:08:33.628Z",
-  "overall": "amber",
-  "headline": "Cylinder 4 misfire code stored; charging voltage a bit low",
+  "createdAt": "2026-12-07T08:08:39.377Z",
+  "status": "amber",
+  "headline": "Cylinder 4 misfire code stored; charging voltage on the low side",
   "items": [
     {
       "name": "Fault codes",
       "status": "amber",
-      "finding": "Stored code P0304: the engine computer saw misfires on cylinder 4. No pending codes. Warning light is off.",
-      "advice": "Check the cylinder 4 spark plug and ignition coil soon. Swap the coil with another cylinder; if the code moves, replace the coil. Do not ignore it, misfires can damage the catalytic converter."
+      "finding": "Stored code P0304: the engine computer saw misfires on cylinder 4. Warning light is off and nothing is pending, so it looks intermittent.",
+      "advice": "Check the cylinder 4 spark plug and ignition coil. Swap the coil with another cylinder; if the code moves, replace the coil. Do not leave it long, misfires can damage the catalytic converter."
     },
     {
       "name": "Charging",
       "status": "amber",
-      "finding": "Running voltage was 13.16 V at idle and 13.33 V driving, peak 13.51 V. Normal is 13.8 to 14.7 V.",
-      "advice": "Have the battery and alternator tested. The Duster's smart charging can run lower, but if lights dim or starting gets slow, check the alternator."
+      "finding": "Running voltage averaged 13.33 V while driving and 13.16 V at idle, max 13.51 V. That never reached the usual 13.8 to 14.7 V range.",
+      "advice": "Have the alternator and battery tested at a garage. Renault smart charging can run lower, but a test will confirm it."
     },
     {
       "name": "Battery",
       "status": "amber",
-      "finding": "Lowest reading was 12.39 V, with the ignition on and engine off for about 3.5 minutes before starting. That points to a battery not fully charged.",
-      "advice": "Avoid long ignition-on time with the engine off. Get a battery load test, especially if it is over 3 years old."
+      "finding": "Lowest reading was 12.39 V with the ignition on before the engine started. That is a little below a fully charged battery.",
+      "advice": "Get the battery load-tested along with the charging check, especially before a long trip."
     },
     {
       "name": "Cooling",
       "status": "green",
-      "finding": "Engine was already warm at start. Coolant stayed 84 to 90 °C in slow traffic at 29 to 32 °C outside.",
-      "advice": "No action. Thermostat and fan look fine. Warm-up time could not be measured on this drive."
+      "finding": "Coolant stayed between 84 and 90 °C, average 86.7 °C, including slow traffic. The engine was already warm at the start, so warm-up time could not be measured.",
+      "advice": "No action needed."
     },
     {
       "name": "Oil temperature",
       "status": "green",
-      "finding": "Oil stayed 79 to 89 °C.",
-      "advice": "No action."
+      "finding": "Oil stayed between 79 and 89 °C.",
+      "advice": "No action needed."
     },
     {
       "name": "Idle stability",
-      "status": "green",
-      "finding": "Idle held close to 800 rpm when stopped. Overall idle variation was 113.8 rpm, mostly from transitions.",
-      "advice": "No action now. Watch for rough idle, which would fit the cylinder 4 misfire."
+      "status": "amber",
+      "finding": "Idle mostly sat close to 800 rpm, but overall idle spread was 113.8 rpm. With the cylinder 4 misfire code, idle quality is worth watching.",
+      "advice": "If the idle feels shaky or the car vibrates at lights, fix the misfire first."
     },
     {
       "name": "Intake air heat",
       "status": "green",
-      "finding": "Intake air was 52 to 65 °C, about 28 °C above outside air, in slow stop-go traffic.",
-      "advice": "Normal for heavy traffic. No action."
+      "finding": "Intake air was 52 to 65 °C with 29 to 32 °C outside. That is normal heat soak in slow traffic.",
+      "advice": "No action needed."
     },
     {
       "name": "Clutch",
       "status": "amber",
-      "finding": "30 slip events flagged over 31 shifts. Gear is inferred, not read from the car, so this likely counts normal clutch engagement.",
-      "advice": "Simple check: in 4th gear around 50 km/h, press the accelerator firmly. If rpm climbs but speed does not, the clutch is slipping."
+      "finding": "The app flagged 30 possible slip events in 31 gear changes. Gear is guessed from rpm and speed, so this may just be normal clutch use during shifts. The 10-second data shows no clear slip while cruising.",
+      "advice": "Do a simple test: in 3rd or 4th gear at low rpm, press the throttle fully. If the rpm climbs faster than the speed, have the clutch checked."
     },
     {
       "name": "Fuel level",
       "status": "amber",
-      "finding": "Fuel was about 10 to 11 percent.",
-      "advice": "Refuel soon. Running low can pull debris into the fuel pump."
+      "finding": "Fuel level read between 10.2 and 11.4 during this drive, so the tank is low.",
+      "advice": "Refuel soon."
     },
     {
       "name": "Driving notes",
       "status": "green",
-      "finding": "30 minute drive, mostly slow traffic. Average 13.6 km/h, top 66 km/h, max 3443 rpm.",
-      "advice": "No concerns from the driving pattern."
+      "finding": "30 minute drive with lots of stop and go: average 13.6 km/h, top speed 66 km/h, top rpm 3443. The engine idled for several minutes at the start and end.",
+      "advice": "No action needed."
     },
     {
-      "name": "Not checked",
-      "status": "green",
-      "finding": "Fuel trims, engine load, airflow (MAF/MAP) and throttle were not reported by the car, so vacuum leaks and mixture could not be checked.",
-      "advice": "No action needed for this report."
+      "name": "Fuel trims, load, airflow, throttle",
+      "status": "unknown",
+      "finding": "Not checked: the car did not report fuel trims, engine load, MAF/MAP or throttle data.",
+      "advice": "No data, so vacuum leaks and lean or rich running could not be checked."
     }
   ]
 }
