@@ -1,74 +1,75 @@
 {
   "token": "0648f29f6adbb840b46150907cff2844",
-  "createdAt": "2026-12-07T08:09:01.362Z",
+  "createdAt": "2026-12-07T08:09:13.444Z",
+  "appVersion": "1.1.30",
   "overall": "amber",
-  "headline": "Cylinder 4 misfire code stored; charging voltage on the low side",
+  "headline": "Cylinder 4 misfire code stored; charging voltage a little low",
   "items": [
     {
       "name": "Fault codes",
       "status": "amber",
-      "finding": "Stored code P0304: the engine detected misfires on cylinder 4. Warning light is off and nothing is pending, so it is intermittent.",
-      "advice": "Check the cylinder 4 spark plug and ignition coil. Swap the coil with another cylinder to test. Clear the code and see if it returns. If the engine light flashes, stop driving."
+      "finding": "Stored code P0304: the engine computer saw misfires on cylinder 4. The warning light is off and nothing is pending now.",
+      "advice": "Check the cylinder 4 spark plug and ignition coil first. Swap the coil with another cylinder, clear the code, and see if it moves. If the engine shakes or the light flashes, stop driving hard and get it checked soon."
     },
     {
-      "name": "Cooling",
-      "status": "green",
-      "finding": "Engine was already warm at start (88°C). Coolant stayed 84–90°C all drive, including in traffic. Thermostat behaves normally.",
-      "advice": "No action. Warm-up time could not be checked on this drive."
-    },
-    {
-      "name": "Oil temperature",
-      "status": "green",
-      "finding": "Oil stayed 79–89°C.",
-      "advice": "No action."
+      "name": "Idle stability",
+      "status": "amber",
+      "finding": "Idle sat steady near 800 rpm when stopped. Overall idle spread was 114 rpm. The 10-second averages can hide short misfires.",
+      "advice": "Watch for shaking at idle. Fixing the cylinder 4 misfire should keep idle smooth."
     },
     {
       "name": "Charging",
       "status": "amber",
-      "finding": "Running voltage averaged 13.2 V at idle and 13.3 V driving, peak 13.5 V. Normal is 13.8–14.7 V.",
-      "advice": "Have the alternator output and battery tested. Some Dusters use smart charging that runs lower, so confirm with a workshop before replacing parts."
+      "finding": "Running voltage averaged 13.3 V driving and 13.2 V at idle, peaking at 13.5 V. That is below the usual 13.8 to 14.7 V.",
+      "advice": "Newer Dusters use smart charging that can run lower on purpose. If the battery feels weak or lights dim, have the alternator and battery tested."
     },
     {
       "name": "Battery",
-      "status": "amber",
-      "finding": "Voltage was 12.4 V with ignition on and engine off for the first 3 minutes.",
-      "advice": "Avoid long ignition-on, engine-off periods. Get a battery health test with the charging check."
+      "status": "green",
+      "finding": "Lowest reading was 12.4 V, before the engine started. That is acceptable with the ignition on.",
+      "advice": "No action now. Recheck if starting feels slow."
     },
     {
-      "name": "Idle stability",
+      "name": "Cooling",
       "status": "green",
-      "finding": "Idle held steady around 795–810 rpm at standstill.",
-      "advice": "No action. Brief misfires may not show in 10-second averages."
+      "finding": "The engine was already warm at start. Coolant stayed 84 to 90 °C, including long idling in traffic.",
+      "advice": "No action. Warm-up time could not be judged on this drive."
+    },
+    {
+      "name": "Oil temperature",
+      "status": "green",
+      "finding": "Oil stayed between 79 and 89 °C.",
+      "advice": "No action."
     },
     {
       "name": "Intake air heat",
-      "status": "amber",
-      "finding": "Intake air was 52–65°C with outside air 29–32°C. That is heat soak in slow city traffic.",
-      "advice": "Check the air intake duct is fitted and not pulling hot under-bonnet air. Expect slightly less power in traffic."
+      "status": "green",
+      "finding": "Intake air was 52 to 65 °C with 29 to 32 °C outside. That is normal for slow, hot city traffic.",
+      "advice": "No action. Keep the air filter clean."
     },
     {
       "name": "Clutch",
       "status": "green",
-      "finding": "At steady cruise, rpm and speed stayed in a constant ratio. No sign of slip under load. The 30 flagged events match normal gear changes.",
-      "advice": "No action."
+      "finding": "Revs and speed stayed locked together at steady cruise around 40 to 60 km/h. The 30 flagged events line up with the 31 gear changes, so they look like shift moments, not slip.",
+      "advice": "No action. Get it checked if revs flare without speed in a high gear uphill."
     },
     {
       "name": "Fuel level",
-      "status": "amber",
-      "finding": "Fuel level read about 10–11 during the drive, which is low.",
-      "advice": "Refuel soon. Running low can make misfires worse."
+      "status": "green",
+      "finding": "Fuel read about 10 to 11 on the gauge scale during the drive.",
+      "advice": "If that is percent, the tank is low. Refuel soon."
     },
     {
       "name": "Driving notes",
       "status": "green",
-      "finding": "30-minute city drive, top speed 66 km/h, average 14 km/h, top rpm 3443. Lots of stop-and-go and idling.",
-      "advice": "No action."
+      "finding": "30-minute drive, average 14 km/h, top 66 km/h. Lots of stop-and-go and about 8 minutes of idling.",
+      "advice": "Normal city use. Long idling adds to the misfire and charging load."
     },
     {
-      "name": "Not checked",
-      "status": "green",
-      "finding": "Fuel trims, engine load, MAF/MAP and throttle were not reported by the car. Vacuum leaks and lean/rich running could not be checked.",
-      "advice": "No action needed for this report."
+      "name": "Fuel trims, load, airflow, throttle",
+      "status": "amber",
+      "finding": "Not checked. The car did not report these extra readings.",
+      "advice": "Cannot judge lean or rich running or vacuum leaks from this pack."
     }
   ]
 }
