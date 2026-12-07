@@ -1,0 +1,80 @@
+{
+  "token": "0648f29f6adbb840b46150907cff2844",
+  "createdAt": "2026-12-07T08:04:54.903Z",
+  "overall": "amber",
+  "headline": "Cylinder 4 misfire code stored; charging voltage on the low side",
+  "items": [
+    {
+      "name": "Fault codes",
+      "status": "amber",
+      "finding": "Stored code P0304: misfire detected in cylinder 4. Check engine light is off and there are no pending codes.",
+      "advice": "Have the cylinder 4 spark plug and ignition coil checked. Swapping the coil with another cylinder shows if the fault follows it. If the light comes on or flashes, stop hard driving and get it checked soon."
+    },
+    {
+      "name": "Idle stability",
+      "status": "amber",
+      "finding": "Idle sat steady near 800 rpm when stopped. Overall idle variation was 114 rpm, partly from pulling away.",
+      "advice": "Idle looks fine now. Recheck after the misfire is fixed. Note any shaking at idle."
+    },
+    {
+      "name": "Charging",
+      "status": "amber",
+      "finding": "Running voltage averaged 13.2 V (13.2 V at idle, 13.3 V driving, max 13.5 V). That is below the usual 13.8 to 14.7 V.",
+      "advice": "This may be the car's smart charging easing off with a full battery. If the battery feels weak or lights dim, have the alternator and regulator tested."
+    },
+    {
+      "name": "Battery",
+      "status": "green",
+      "finding": "Lowest reading was 12.4 V, with the engine off and ignition on. No deep dips seen.",
+      "advice": "No action needed. A resting test with everything off would confirm battery health."
+    },
+    {
+      "name": "Cooling",
+      "status": "green",
+      "finding": "Coolant held 84 to 90 °C through traffic and idle, with 29 to 32 °C outside. No overheating.",
+      "advice": "No action needed."
+    },
+    {
+      "name": "Warm-up and thermostat",
+      "status": "green",
+      "finding": "Engine was already warm at the start (88 °C), so warm-up time could not be measured. Temperature stayed stable, so the thermostat seems to regulate well.",
+      "advice": "Start a report from a cold engine to check warm-up time."
+    },
+    {
+      "name": "Oil temperature",
+      "status": "green",
+      "finding": "Oil stayed between 79 and 89 °C.",
+      "advice": "No action needed."
+    },
+    {
+      "name": "Intake air heat",
+      "status": "amber",
+      "finding": "Intake air averaged 58 °C (52 to 65 °C), about 28 °C above outside air. Typical of slow traffic, but on the warm side.",
+      "advice": "Check the air filter and intake path are clear. Hot intake air slightly cuts power."
+    },
+    {
+      "name": "Clutch",
+      "status": "green",
+      "finding": "The app logged 30 possible slip events over 31 shifts. That pattern points to normal gear changes being counted. Engine speed and road speed stayed in a steady ratio when cruising.",
+      "advice": "No sign of real slip. Watch for revs rising without the car speeding up in high gear."
+    },
+    {
+      "name": "Fuel level",
+      "status": "amber",
+      "finding": "Fuel level read about 10 to 11 the whole drive.",
+      "advice": "Refuel soon. Running very low can draw sediment into the fuel system."
+    },
+    {
+      "name": "Fuel trims, load, airflow, throttle",
+      "status": "green",
+      "finding": "Not checked. The car did not report these extra readings.",
+      "advice": "These would help pin down the misfire and any air leak. No action possible from this data."
+    },
+    {
+      "name": "Driving notes",
+      "status": "green",
+      "finding": "About 30 minutes, the first 3.5 minutes with the engine off. Average 14 km/h, top 66 km/h. About half the time was stopped or idling.",
+      "advice": "Mostly stop-and-go use. Normal for city driving."
+    }
+  ]
+}
